@@ -1,0 +1,77 @@
+SAAS ENTERPRISE SUBSCRIPTION AGREEMENT
+
+Between:
+CLOUDPRO ENTERPRISE SOLUTIONS LLC ("Provider")
+AND
+BRIGHTSTACK TECHNOLOGIES INC. ("Subscriber")
+
+Effective Date: January 10, 2021
+
+1. SERVICES
+Provider grants Subscriber a non-exclusive, non-transferable license to access and use
+the CloudPro ERP Platform ("Platform") during the Subscription Term.
+
+2. SUBSCRIPTION TERM
+2.1 Initial Term: Two (2) years commencing on the Effective Date.
+2.2 Fees: $120,000 per year, payable annually in advance.
+
+3. SERVICE LEVELS
+3.1 Uptime: 99.9% monthly availability.
+3.2 Support: 24/7 technical support with 4-hour response time for critical issues.
+
+4. DATA OWNERSHIP
+4.1 Subscriber retains all rights to Subscriber Data uploaded to the Platform.
+4.2 Provider shall not access Subscriber Data except as necessary for service delivery.
+
+5. SECURITY
+5.1 Provider shall implement industry-standard security measures including encryption at
+rest and in transit, multi-factor authentication, and regular security audits.
+
+6. CONFIDENTIALITY
+6.1 Each party shall maintain the confidentiality of the other's proprietary information.
+
+7. LIMITATION OF LIABILITY
+7.1 Provider's total liability shall not exceed fees paid in the 12 months preceding claim.
+7.2 Neither party liable for indirect, consequential, or punitive damages.
+
+8. INDEMNIFICATION
+8.1 Provider indemnifies Subscriber against third-party IP infringement claims.
+8.2 Subscriber indemnifies Provider against claims arising from Subscriber Data.
+
+9. TERMINATION
+9.1 Either party may terminate for material breach with 30 days' written notice.
+9.2 Upon termination, Provider shall export Subscriber Data within 30 days.
+
+10. GOVERNING LAW
+10.1 This Agreement is governed by the laws of the State of Delaware.
+
+11. DISPUTE RESOLUTION
+11.1 Disputes shall be resolved through binding arbitration under AAA Commercial Rules.
+
+12. GENERAL PROVISIONS
+
+12.1 Assignment: Neither party may assign without prior written consent.
+
+12.2 Notices: All notices shall be in writing and sent to the addresses on file.
+
+12.3 Amendments: Modifications require written agreement signed by both parties.
+
+12.4 Automatic Renewal: This Agreement shall automatically renew for successive one (1)
+year periods unless either party provides written notice of non-renewal at least ninety
+(90) days prior to the expiration of the then-current term. Renewal shall be at the
+then-current list price.
+
+12.5 Waiver: Failure to enforce any provision shall not constitute a waiver.
+
+12.6 Entire Agreement: This Agreement is the entire agreement between the parties.
+
+13. ELECTRONIC SIGNATURE
+13.1 This Agreement may be executed electronically. Electronic signatures shall have the
+same legal effect as original signatures.
+
+CLOUDPRO ENTERPRISE SOLUTIONS LLC     BRIGHTSTACK TECHNOLOGIES INC.
+By: /s/ Michael Torres                By: /s/ Sarah Kim
+Title: VP of Sales                    Title: CEO
+Date: January 10, 2021               Date: January 10, 2021
+
+[Signed via DocuSign — Document ID: DSX-2021-00847]

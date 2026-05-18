@@ -1,0 +1,65 @@
+LOGISTICS SERVICES AGREEMENT
+
+Between:
+SHOPMAX PLC ("Client")
+AND
+SWIFTLOGISTICS LTD ("Service Provider")
+
+Effective Date: June 1, 2022
+
+1. SCOPE OF SERVICES
+Service Provider shall provide package delivery services for Client's e-commerce operations
+during the peak holiday season (November 15 — December 31, 2022), handling up to 10,000
+packages.
+
+2. DELIVERY STANDARDS
+2.1 All packages shall be delivered within 3 business days of dispatch.
+2.2 Service Provider shall maintain a 98% on-time delivery rate.
+2.3 Delivery tracking and proof of delivery required for all shipments.
+
+3. PRICING
+3.1 Fixed price: £4.50 per package for standard delivery.
+3.2 Total estimated contract value: £45,000 (10,000 packages).
+
+4. SERVICE LEVEL AGREEMENT
+4.1 On-Time Rate: ≥ 98%
+4.2 Damage Rate: ≤ 0.5%
+4.3 Customer Complaint Rate: ≤ 1%
+
+5. INSURANCE
+5.1 Service Provider shall maintain cargo insurance of at least £2,000,000.
+
+6. TERM
+6.1 November 15, 2022 to December 31, 2022.
+
+7. TERMINATION
+7.1 Either party may terminate for material breach with 10 days' written notice.
+
+8. LIQUIDATED DAMAGES
+
+8.1 In the event of late delivery, the Service Provider shall pay to the Client liquidated
+damages in the amount of £50 per package per day of delay, commencing from the agreed
+delivery date.
+
+8.2 The parties acknowledge that this sum represents a genuine pre-estimate of the loss
+that the Client would suffer from late delivery during peak season, including customer
+refunds, loss of goodwill, and increased customer acquisition costs.
+
+8.3 The maximum aggregate liquidated damages under this Section shall not exceed £3,000,000.
+
+9. LIMITATION OF LIABILITY
+9.1 Subject to Section 8, neither party's total liability shall exceed £500,000.
+9.2 Neither party shall be liable for indirect or consequential damages except as expressly
+provided in Section 8.
+
+10. FORCE MAJEURE
+10.1 Neither party shall be liable for delays caused by events beyond reasonable control.
+
+11. GOVERNING LAW
+11.1 This Agreement is governed by the laws of England and Wales.
+11.2 The courts of England and Wales shall have exclusive jurisdiction.
+
+SHOPMAX PLC                           SWIFTLOGISTICS LTD
+By: /s/ Charles Hamilton              By: /s/ Margaret Wells
+Title: COO                            Title: Managing Director
+Date: June 1, 2022                    Date: June 1, 2022

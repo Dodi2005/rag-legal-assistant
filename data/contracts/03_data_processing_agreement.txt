@@ -1,0 +1,115 @@
+DATA PROCESSING AGREEMENT
+
+Between:
+FINSECURE GmbH ("Controller"), a German company
+AND
+CLOUDVAULT SYSTEMS B.V. ("Processor"), a Dutch company
+
+Effective Date: January 8, 2021
+
+RECITALS
+
+This Data Processing Agreement ("DPA") is entered into pursuant to Article 28 of the
+General Data Protection Regulation (EU) 2016/679 ("GDPR") and governs the processing
+of personal data by Processor on behalf of Controller.
+
+ARTICLE 1 — DEFINITIONS
+
+1.1 "Personal Data" means any information relating to an identified or identifiable
+natural person, as defined in Article 4(1) GDPR.
+
+1.2 "Processing" has the meaning given in Article 4(2) GDPR.
+
+1.3 "Data Subjects" means Controller's customers and end users.
+
+ARTICLE 2 — SCOPE OF PROCESSING
+
+2.1 Processor shall process Personal Data solely for the purpose of providing cloud
+hosting and infrastructure services as described in the Master Services Agreement.
+
+2.2 Categories of Personal Data: names, email addresses, bank account numbers,
+transaction histories, IP addresses.
+
+2.3 Categories of Data Subjects: Controller's retail and business banking customers.
+
+ARTICLE 3 — PROCESSOR OBLIGATIONS
+
+3.1 Processor shall process Personal Data only on documented instructions from Controller.
+
+3.2 Processor shall ensure that persons authorized to process Personal Data have committed
+themselves to confidentiality.
+
+3.3 Processor shall not engage a sub-processor without Controller's prior written consent.
+
+ARTICLE 4 — SECURITY MEASURES
+
+4.1 Processor shall implement and maintain appropriate technical and organizational measures
+to ensure a level of security appropriate to the risk, as required by Article 32 GDPR.
+
+4.2 Processor shall implement and maintain industry-standard security measures to protect
+Personal Data against unauthorized access, disclosure, alteration, or destruction.
+
+4.3 Processor shall maintain ISO 27001 certification or equivalent information security
+management system.
+
+4.4 Processor shall conduct regular security assessments and penetration testing at least
+annually.
+
+ARTICLE 5 — DATA BREACH NOTIFICATION
+
+5.1 Processor shall notify Controller without undue delay, and in any event within 72 hours,
+after becoming aware of a Personal Data breach.
+
+5.2 Notification shall include: nature of breach, categories of data affected, approximate
+number of data subjects, likely consequences, and measures taken.
+
+ARTICLE 6 — DATA SUBJECT RIGHTS
+
+6.1 Processor shall assist Controller in responding to Data Subject requests under Articles
+15-22 GDPR (access, rectification, erasure, portability, etc.).
+
+ARTICLE 7 — AUDITS
+
+7.1 Processor shall make available to Controller all information necessary to demonstrate
+compliance with this DPA and allow for audits.
+
+ARTICLE 8 — SUB-PROCESSORS
+
+8.1 Processor may engage sub-processors listed in Annex B, subject to Controller's approval.
+
+8.2 Processor shall impose equivalent data protection obligations on sub-processors.
+
+ARTICLE 9 — INTERNATIONAL TRANSFERS
+
+9.1 Personal Data shall not be transferred outside the EEA without appropriate safeguards
+under Chapter V GDPR (Standard Contractual Clauses, adequacy decision, or BCRs).
+
+ARTICLE 10 — TERM AND TERMINATION
+
+10.1 This DPA shall remain in effect for the duration of the Master Services Agreement.
+
+10.2 Upon termination, Processor shall delete or return all Personal Data within 30 days.
+
+ARTICLE 11 — LIABILITY
+
+11.1 Processor's total aggregate liability under this Agreement shall not exceed the fees
+paid by Controller to Processor in the twelve (12) months preceding the claim, currently
+estimated at EUR 240,000.
+
+11.2 This limitation shall not apply to liability arising from Processor's willful
+misconduct or gross negligence.
+
+11.3 Nothing in this DPA limits either party's liability to Data Subjects under Article 82
+GDPR or regulatory fines under Article 83 GDPR.
+
+ARTICLE 12 — GOVERNING LAW
+
+12.1 This DPA shall be governed by the laws of Germany.
+
+SIGNATURES
+
+FINSECURE GmbH                        CLOUDVAULT SYSTEMS B.V.
+By: /s/ Dr. Klaus Weber               By: /s/ Anna van den Berg
+Name: Dr. Klaus Weber                 Name: Anna van den Berg
+Title: CEO                            Title: Managing Director
+Date: January 8, 2021                 Date: January 8, 2021

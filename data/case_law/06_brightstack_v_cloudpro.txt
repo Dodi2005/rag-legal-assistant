@@ -1,0 +1,112 @@
+UNITED STATES DISTRICT COURT
+DISTRICT OF DELAWARE
+---------------------------------------------
+
+BRIGHTSTACK TECHNOLOGIES INC.,
+    Plaintiff,
+        v.                                    Case No. 1:2023-CV-00672
+CLOUDPRO ENTERPRISE SOLUTIONS LLC,
+    Defendant.
+---------------------------------------------
+
+OPINION AND ORDER
+
+JUDGE PATRICIA A. HENDRICKS
+
+BACKGROUND
+
+BrightStack Technologies Inc. ("BrightStack"), a startup with 45 employees, entered into a
+SaaS Enterprise Subscription Agreement ("Agreement") with CloudPro Enterprise Solutions LLC
+("CloudPro") on January 10, 2021, for CloudPro's enterprise resource planning (ERP) platform.
+
+The Agreement had an initial term of two years with an annual subscription fee of $120,000.
+On January 5, 2023, CloudPro automatically renewed the Agreement for a third year and charged
+BrightStack $120,000.
+
+BrightStack seeks a refund, arguing it was unaware of the auto-renewal provision and that
+the clause is unenforceable.
+
+RELEVANT CONTRACT PROVISIONS
+
+Section 12.4 — Automatic Renewal:
+"This Agreement shall automatically renew for successive one (1) year periods unless either
+party provides written notice of non-renewal at least ninety (90) days prior to the
+expiration of the then-current term. Renewal shall be at the then-current list price."
+
+The Agreement was a 40-page document signed electronically via DocuSign. Section 12.4 was
+located on page 34, in the same font size and formatting as the rest of the contract. No
+separate acknowledgment of the auto-renewal provision was required.
+
+LEGAL ANALYSIS
+
+I. ENFORCEABILITY OF AUTO-RENEWAL CLAUSES
+
+Auto-renewal clauses are generally enforceable in B2B contracts. However, enforceability
+depends on several factors:
+
+A. Conspicuous Notice Requirement
+
+Several states have enacted statutes requiring "conspicuous" notice of auto-renewal terms:
+
+1. California (Cal. Bus. & Prof. Code § 17600 et seq.) — Requires "clear and conspicuous"
+   disclosure of automatic renewal terms BEFORE the consumer accepts the offer. While
+   primarily consumer-focused, California courts have applied similar principles to B2B
+   contracts involving small businesses.
+
+2. New York (GBL § 527) — Requires service providers to give notice of auto-renewal terms
+   "in a clear and conspicuous manner" before the agreement is entered into.
+
+3. Illinois (815 ILCS 601/1 et seq.) — The Automatic Contract Renewal Act requires
+   conspicuous disclosure and affirmative consent for auto-renewal terms.
+
+In this case, the auto-renewal clause was NOT conspicuously disclosed. It was buried on
+page 34 of a 40-page agreement without any visual emphasis (bold, larger font, separate
+acknowledgment box).
+
+B. Electronic Signature and Statute of Frauds
+
+BrightStack signed the Agreement via DocuSign. Under the Electronic Signatures in Global
+and National Commerce Act (E-SIGN Act, 15 U.S.C. § 7001) and the Uniform Electronic
+Transactions Act (UETA), electronic signatures are legally valid and satisfy the Statute
+of Frauds.
+
+The Court finds that BrightStack's electronic signature is valid and binding. The issue is
+not the validity of the signature but whether BrightStack had reasonable notice of the
+auto-renewal terms.
+
+C. Reasonable Notice for Renewal
+
+Even where the initial auto-renewal clause is enforceable, many jurisdictions require the
+renewing party to provide advance notice before the renewal takes effect. CloudPro did NOT
+send any reminder or notification to BrightStack before the automatic renewal on January 10,
+2023, despite BrightStack's 90-day cancellation deadline of October 12, 2022.
+
+II. UNCONSCIONABILITY ANALYSIS
+
+BrightStack argues the auto-renewal clause is unconscionable:
+
+Procedural Unconscionability: The clause was buried in a lengthy adhesion contract with no
+separate acknowledgment required. BrightStack, a small startup, had no bargaining power to
+negotiate the terms. The electronic signature process did not highlight the auto-renewal
+provision.
+
+Substantive Unconscionability: The 90-day advance notice requirement is commercially
+burdensome, particularly when the vendor provides no reminder. The automatic charge of
+$120,000 without any prior notice or confirmation is disproportionate.
+
+III. HOLDING
+
+The Court finds that while auto-renewal clauses are generally enforceable in B2B contracts,
+CloudPro's implementation fails on conspicuousness grounds. The clause was not prominently
+disclosed, no renewal reminder was sent, and the 90-day cancellation window combined with
+the lack of notice creates an unreasonable burden.
+
+HELD: The auto-renewal of the SaaS Enterprise Subscription Agreement is VOIDABLE.
+BrightStack is entitled to a refund of $120,000 for the unwanted third-year subscription.
+CloudPro is ordered to implement conspicuous auto-renewal notices in future agreements.
+
+ORDERED this 5th day of July, 2023.
+
+/s/ Judge Patricia A. Hendricks
+United States District Court
+District of Delaware

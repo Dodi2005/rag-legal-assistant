@@ -1,0 +1,107 @@
+SUPPLY AGREEMENT
+
+Between:
+ALPHA CORPORATION ("Buyer"), a Delaware corporation
+AND
+BETASUPPLY LLC ("Supplier"), a Nevada limited liability company
+
+Effective Date: March 15, 2018
+
+RECITALS
+
+WHEREAS, Buyer is in the business of manufacturing electronic devices and requires a
+reliable supply of specialized semiconductor components; and
+
+WHEREAS, Supplier is in the business of manufacturing and distributing semiconductor
+components and is willing to supply such components to Buyer;
+
+NOW, THEREFORE, in consideration of the mutual covenants herein, the parties agree:
+
+ARTICLE 1 — DEFINITIONS
+
+1.1 "Components" means the specialized semiconductor components described in Exhibit A,
+including part numbers SC-4400 through SC-4450.
+
+1.2 "Delivery Schedule" means the quarterly delivery schedule set forth in Exhibit B.
+
+1.3 "Contract Price" means the prices set forth in Exhibit C.
+
+ARTICLE 2 — SUPPLY OBLIGATION
+
+2.1 Supplier agrees to manufacture and deliver the Components to Buyer in accordance with
+the Delivery Schedule and specifications set forth in Exhibit A.
+
+2.2 Supplier shall maintain adequate inventory levels to fulfill orders within 30 days of
+receipt of a purchase order.
+
+ARTICLE 3 — TERM
+
+3.1 This Agreement shall commence on the Effective Date and continue for a period of three
+(3) years, unless terminated earlier in accordance with this Agreement.
+
+ARTICLE 4 — PRICING AND PAYMENT
+
+4.1 Buyer shall pay the Contract Price for all Components delivered and accepted.
+
+4.2 Payment terms are Net 45 days from receipt of invoice.
+
+4.3 Prices are fixed for the first year and subject to annual adjustment of no more than 3%
+based on the Producer Price Index.
+
+ARTICLE 5 — QUALITY AND WARRANTIES
+
+5.1 Supplier warrants that all Components shall conform to the specifications in Exhibit A
+and shall be free from defects in material and workmanship.
+
+5.2 Supplier shall maintain ISO 9001 certification throughout the term of this Agreement.
+
+ARTICLE 6 — DELIVERY
+
+6.1 Delivery shall be FOB Buyer's facility at 1200 Tech Park Drive, San Jose, CA 95134.
+
+6.2 Title and risk of loss pass to Buyer upon delivery to Buyer's facility.
+
+ARTICLE 7 — FORCE MAJEURE
+
+7.1 Neither party shall be liable for any failure or delay in performing its obligations
+under this Agreement where such failure or delay results from Force Majeure Events, defined
+as: natural disasters, acts of God, war, terrorism, governmental action, fire, flood,
+earthquake, or labor strikes. The affected party must provide written notice within ten (10)
+business days of the occurrence of the Force Majeure Event.
+
+7.2 Force majeure shall not excuse performance if the event was reasonably foreseeable at
+the time of execution or if the affected party failed to take commercially reasonable steps
+to mitigate the impact.
+
+7.3 If a Force Majeure Event continues for more than ninety (90) consecutive days, either
+party may terminate this Agreement upon thirty (30) days' written notice.
+
+ARTICLE 8 — INDEMNIFICATION
+
+8.1 Each party shall indemnify the other against any third-party claims arising from the
+indemnifying party's breach of this Agreement or negligence.
+
+ARTICLE 9 — LIMITATION OF LIABILITY
+
+9.1 IN NO EVENT SHALL EITHER PARTY'S TOTAL LIABILITY EXCEED THE AMOUNTS PAID OR PAYABLE
+UNDER THIS AGREEMENT IN THE TWELVE (12) MONTHS PRECEDING THE CLAIM.
+
+9.2 NEITHER PARTY SHALL BE LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, OR CONSEQUENTIAL
+DAMAGES.
+
+9.3 Notwithstanding Section 9.2, consequential damages for supply disruption shall be
+capped at $1,500,000.
+
+ARTICLE 10 — GOVERNING LAW AND DISPUTE RESOLUTION
+
+10.1 This Agreement shall be governed by the laws of the State of California.
+
+10.2 Any dispute shall be resolved through binding arbitration under AAA Commercial Rules.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the Effective Date.
+
+ALPHA CORPORATION                    BETASUPPLY LLC
+By: /s/ James T. Morgan              By: /s/ Lisa K. Zhang
+Name: James T. Morgan                Name: Lisa K. Zhang
+Title: CEO                           Title: CEO
+Date: March 15, 2018                 Date: March 15, 2018

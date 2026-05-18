@@ -1,0 +1,103 @@
+HIGH COURT OF JUSTICE
+QUEEN'S BENCH DIVISION — COMMERCIAL COURT
+---------------------------------------------
+
+SHOPMAX PLC
+    Claimant,
+        v.                                    Case No. [2023] EWHC 2847 (Comm)
+SWIFTLOGISTICS LTD
+    Defendant.
+---------------------------------------------
+
+JUDGMENT
+
+THE HONOURABLE MR JUSTICE PEMBERTON
+
+FACTS
+
+ShopMax PLC ("ShopMax"), an e-commerce platform, entered into a Logistics Services Agreement
+dated June 1, 2022, with SwiftLogistics Ltd ("SwiftLogistics") for the delivery of up to
+10,000 packages during the peak holiday season (November 15 — December 31, 2022).
+
+Section 8.1 — Liquidated Damages:
+"In the event of late delivery, the Service Provider shall pay to the Client liquidated
+damages in the amount of £50 per package per day of delay, commencing from the agreed
+delivery date."
+
+SwiftLogistics was 5 days late on the delivery of 8,000 packages. ShopMax claims liquidated
+damages of £2,000,000 (8,000 packages × £50 × 5 days).
+
+SwiftLogistics contends the clause is an unenforceable penalty.
+
+LEGAL FRAMEWORK
+
+I. THE CAVENDISH SQUARE TEST
+
+The Supreme Court in Cavendish Square Holding BV v Makdessi [2015] UKSC 67 reformulated the
+test for distinguishing liquidated damages from penalties. The key question is:
+
+"Whether the impugned provision is a secondary obligation which imposes a detriment on the
+contract-breaker out of all proportion to any legitimate interest of the innocent party in
+the enforcement of the primary obligation."
+
+The Court identified the following principles:
+(a) The clause must protect a "legitimate interest" of the innocent party
+(b) The amount must not be "extravagant, exorbitant, or unconscionable" relative to that
+    interest
+(c) The clause need NOT be a precise pre-estimate of loss — it need only be proportionate
+(d) The burden of proof lies with the party challenging the clause
+
+II. US LAW COMPARISON
+
+Under US law (Restatement (Second) of Contracts § 356), a liquidated damages clause is
+enforceable if:
+(a) The amount is reasonable in light of the ANTICIPATED or ACTUAL loss caused by the breach
+(b) The difficulties of proof of loss are such that a liquidated damages clause is a
+    reasonable mechanism
+
+Unlike English law post-Cavendish, US courts traditionally require the amount to be a
+"reasonable forecast" of probable damages at the time of contracting.
+
+ANALYSIS
+
+III. SHOPMAX'S LEGITIMATE INTEREST
+
+ShopMax demonstrated a legitimate interest in timely delivery:
+- Late deliveries during peak season directly cause customer complaints and refunds
+- ShopMax's average order value was £85; a 5-day delay resulted in a 40% cancellation rate
+- ShopMax's actual measured losses: refunds (£1,360,000) + customer acquisition cost to
+  replace lost customers (£520,000) + reputational damage (estimated £300,000)
+- Total actual losses: approximately £2,180,000
+
+IV. PROPORTIONALITY ASSESSMENT
+
+The liquidated damages claim of £2,000,000 is LESS than the estimated actual losses of
+£2,180,000. The £50/package/day rate was calculated based on:
+- Average order value (£85)
+- Expected cancellation rate for late deliveries (35-45%)
+- Customer acquisition cost (£65 per new customer)
+
+The Court finds:
+1. The clause protects a legitimate business interest (timely delivery during peak season)
+2. The amount (£2M) is NOT disproportionate to the legitimate interest (actual loss £2.18M)
+3. The rate of £50/package/day was a reasonable commercial assessment, not a "terrifying"
+   amount designed to punish
+
+V. CONCLUSION ON PENALTY
+
+Applying the Cavendish Square test, the liquidated damages clause in Section 8.1 is NOT a
+penalty. The amount is proportionate to ShopMax's legitimate interest in the timely
+performance of SwiftLogistics' delivery obligations.
+
+HOLDING
+
+HELD: The liquidated damages clause in Section 8.1 of the Logistics Services Agreement is
+enforceable. It protects a legitimate interest and the amount claimed (£2,000,000) is
+proportionate to ShopMax's actual losses (£2,180,000). SwiftLogistics is ordered to pay
+£2,000,000 in liquidated damages plus costs.
+
+JUDGMENT for the Claimant.
+
+/s/ Mr Justice Pemberton
+High Court of Justice
+Queen's Bench Division

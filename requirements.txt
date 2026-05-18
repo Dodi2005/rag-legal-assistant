@@ -1,0 +1,36 @@
+# Core Framework
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+langchain-text-splitters>=0.3.0
+langgraph>=0.2.0
+
+# Google Gemini (primary LLM + embeddings)
+langchain-google-genai>=2.0.0
+google-generativeai>=0.8.0
+
+# HuggingFace (free local embeddings for comparison)
+langchain-huggingface>=0.1.0
+sentence-transformers>=3.0.0
+
+# Vector Store
+faiss-cpu>=1.8.0
+
+# Document Loading
+PyMuPDF>=1.24.0
+
+# Evaluation
+ragas>=0.2.0
+
+# UI
+streamlit>=1.38.0
+
+# Utilities
+python-dotenv>=1.0.0
+tiktoken>=0.7.0
+
+# Notebooks
+jupyter>=1.0.0
+ipykernel>=6.0.0
+matplotlib>=3.9.0
+pandas>=2.2.0

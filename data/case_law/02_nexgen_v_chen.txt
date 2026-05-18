@@ -1,0 +1,95 @@
+COURT OF APPEAL OF THE STATE OF CALIFORNIA
+SECOND APPELLATE DISTRICT
+---------------------------------------------
+
+NEXGEN SOFTWARE INC.,
+    Plaintiff and Appellant,
+        v.                                    Case No. B298341
+EMILY CHEN,
+    Defendant and Respondent.
+---------------------------------------------
+
+OPINION
+
+PRESIDING JUSTICE ROBERT K. YAMAMOTO
+
+FACTUAL BACKGROUND
+
+Emily Chen ("Chen") was employed as a Senior Software Engineer at NexGen Software Inc.
+("NexGen") from June 2019 to January 2023. Upon hiring, Chen signed an Employment Agreement
+containing a non-compete clause in Section 8.2:
+
+"For a period of two (2) years following termination of employment, Employee shall not,
+directly or indirectly, engage in, consult for, or be employed by any business entity that
+competes with the Company in the Software-as-a-Service (SaaS) industry anywhere in the
+United States."
+
+Chen resigned on January 15, 2023, and accepted a position at CloudFirst Technologies, a
+direct SaaS competitor based in Austin, Texas, on February 1, 2023. NexGen sought a
+preliminary injunction and damages.
+
+LEGAL ANALYSIS
+
+I. CALIFORNIA BUSINESS AND PROFESSIONS CODE SECTION 16600
+
+California Business and Professions Code Section 16600 provides:
+"Except as provided in this chapter, every contract by which anyone is restrained from
+engaging in a lawful profession, trade, or business of any kind is to that extent void."
+
+This statute represents one of the strongest public policies in California against
+restraints on competition. The California Supreme Court in Edwards v. Arthur Andersen LLP,
+44 Cal.4th 937 (2008), held that Section 16600 invalidates non-compete agreements REGARDLESS
+of whether the restraint is "reasonable" — rejecting the "narrow restraint" exception adopted
+by other jurisdictions.
+
+II. APPLICATION TO THE PRESENT CASE
+
+Chen's non-compete clause is a classic restraint of trade under Section 16600:
+1. It prohibits Chen from working in her profession (software engineering in SaaS)
+2. It applies nationwide for two years
+3. It covers the entire SaaS industry, not just direct competitors
+
+Under Edwards, this clause is void and unenforceable in California, regardless of its
+geographic scope, duration, or the employer's legitimate business interests.
+
+III. CHOICE-OF-LAW ANALYSIS
+
+NexGen argues that the Employment Agreement contains a Texas choice-of-law provision
+(Section 14.1) and that Texas law, which permits reasonable non-competes under Tex. Bus. &
+Com. Code § 15.50, should govern.
+
+However, California has a strong public policy exception to choice-of-law analysis. Under
+the Restatement (Second) of Conflict of Laws § 187(2), a contractual choice-of-law provision
+will not be honored if:
+(a) Application of the chosen law would be contrary to a fundamental policy of a state with
+    a materially greater interest; and
+(b) That state's law would govern in the absence of the choice-of-law provision.
+
+California's prohibition on non-competes is a "fundamental policy" of the state. Chen was
+employed in California, performed her work in California, and California has a materially
+greater interest in the dispute. The Texas choice-of-law provision does not override
+California's Section 16600.
+
+IV. AVAILABLE ALTERNATIVES FOR EMPLOYER PROTECTION
+
+While non-compete clauses are unenforceable in California, NexGen retains the following
+remedies:
+1. Trade Secret Claims: Under the California Uniform Trade Secrets Act (Cal. Civ. Code
+   § 3426 et seq.), NexGen may pursue claims if Chen used proprietary information
+2. Non-Solicitation of Clients: Customer non-solicitation clauses may be enforceable if
+   narrowly tailored (but see AMN Healthcare, Inc. v. Aya Healthcare Services, Inc.)
+3. Confidentiality Agreements: Standard NDAs protecting proprietary information remain
+   enforceable
+
+HOLDING
+
+HELD: The non-compete clause in Section 8.2 of Chen's Employment Agreement is VOID and
+UNENFORCEABLE under California Business and Professions Code Section 16600. The Texas
+choice-of-law provision does not override California's fundamental public policy. NexGen's
+request for preliminary injunction is DENIED.
+
+AFFIRMED.
+
+/s/ Presiding Justice Robert K. Yamamoto
+Court of Appeal, Second Appellate District
+State of California

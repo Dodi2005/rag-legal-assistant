@@ -1,0 +1,117 @@
+UNITED STATES DISTRICT COURT
+CENTRAL DISTRICT OF CALIFORNIA
+---------------------------------------------
+
+MARCUS THOMPSON,
+    Plaintiff,
+        v.                                    Case No. 2:2023-CV-05891
+SAFETECH INDUSTRIES INC.,
+    Defendant.
+---------------------------------------------
+
+OPINION AND ORDER
+
+JUDGE LINDA R. MARTINEZ
+
+BACKGROUND
+
+Marcus Thompson ("Thompson") was employed as a Quality Assurance Manager at SafeTech
+Industries Inc. ("SafeTech"), a private company that manufactures industrial safety equipment,
+from March 2019 to August 2023. Thompson was an at-will employee under California law.
+
+In June 2023, Thompson discovered that SafeTech's flagship product, the ST-5000 industrial
+harness, had a structural defect in the locking mechanism that could fail under loads
+exceeding 200 pounds — below the rated 350-pound capacity. Thompson reported this defect
+directly to CEO David Park on June 15, 2023, via email, recommending an immediate product
+recall.
+
+On June 20, 2023, SafeTech's HR department placed Thompson on a Performance Improvement Plan
+("PIP") citing "failure to meet quality metrics" and "poor communication with management."
+On August 1, 2023, Thompson was terminated for "failure to satisfactorily complete the PIP."
+
+Thompson filed suit alleging wrongful termination in violation of public policy based on
+whistleblower retaliation.
+
+LEGAL ANALYSIS
+
+I. AT-WILL EMPLOYMENT AND EXCEPTIONS
+
+California follows the at-will employment doctrine (Cal. Lab. Code § 2922), meaning an
+employer may terminate an employee at any time for any reason or no reason, with or without
+cause.
+
+However, California recognizes several exceptions:
+
+A. Public Policy Exception (Tameny v. Atlantic Richfield Co.)
+An employer may not terminate an employee for reasons that violate fundamental public policy.
+This includes termination for:
+- Refusing to violate a statute
+- Performing a statutory obligation
+- Exercising a statutory right
+- Reporting a statutory violation (whistleblowing)
+
+B. Statutory Whistleblower Protections
+California Labor Code § 1102.5 provides:
+"An employer, or any person acting on behalf of the employer, shall not retaliate against
+an employee for disclosing information... if the employee has reasonable cause to believe
+that the information discloses a violation of state or federal statute, or a violation of
+or noncompliance with a local, state, or federal rule or regulation."
+
+II. FEDERAL WHISTLEBLOWER STATUTES
+
+A. Sarbanes-Oxley Act (SOX) § 806
+SOX whistleblower protections apply ONLY to employees of publicly traded companies or their
+subsidiaries. SafeTech is a PRIVATE company. Therefore, SOX § 806 does NOT apply.
+
+B. Dodd-Frank Act § 922
+Dodd-Frank whistleblower protections primarily apply to reports of securities law violations
+to the SEC. SafeTech is private and the product defect is a safety issue, not a securities
+violation. Dodd-Frank does NOT apply.
+
+C. OSHA Whistleblower Protections
+Under Section 11(c) of the Occupational Safety and Health Act, an employer may not retaliate
+against an employee for reporting a workplace safety hazard. This protection applies to
+PRIVATE companies. Thompson's report of a defective safety product that could cause workplace
+injuries falls squarely within OSHA's protections.
+
+III. BURDEN OF PROOF — TEMPORAL PROXIMITY
+
+Thompson must establish a prima facie case of retaliation by showing:
+1. He engaged in protected activity (reporting the defect)
+2. He suffered an adverse employment action (termination)
+3. There was a causal connection between the two
+
+The temporal proximity here is striking: Thompson reported the defect on June 15, 2023.
+The PIP was initiated on June 20, 2023 — just FIVE DAYS later. He was terminated on
+August 1, 2023 — less than seven weeks after his report.
+
+The Court finds that this timeline creates a strong inference of retaliation. See Wysocki
+v. Int'l Business Machines Corp., 607 F.3d 1102 (6th Cir. 2010) (temporal proximity of
+days creates inference of causation).
+
+IV. PRETEXT ANALYSIS
+
+SafeTech claims the termination was based on legitimate performance concerns documented
+in the PIP. However:
+- Thompson's performance reviews for 2020, 2021, and 2022 were all rated "Exceeds
+  Expectations"
+- No performance concerns were documented before June 20, 2023
+- The PIP was initiated without the standard HR investigation process
+- Thompson's direct supervisor, Maria Santos, testified that Thompson was "one of our
+  best quality managers"
+
+The Court finds that SafeTech's stated performance-based reasons are PRETEXTUAL.
+
+HOLDING
+
+HELD: Thompson's termination constitutes wrongful termination in violation of public policy
+under California's whistleblower protection statutes (Lab. Code § 1102.5) and OSHA Section
+11(c). While Sarbanes-Oxley and Dodd-Frank do not apply to this private company, California
+state law provides robust whistleblower protections. SafeTech is liable for compensatory
+damages, including back pay, front pay, emotional distress damages, and attorney's fees.
+
+ORDERED this 12th day of January, 2024.
+
+/s/ Judge Linda R. Martinez
+United States District Court
+Central District of California

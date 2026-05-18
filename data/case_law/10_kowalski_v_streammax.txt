@@ -1,0 +1,131 @@
+UNITED STATES COURT OF APPEALS
+FOR THE NINTH CIRCUIT
+---------------------------------------------
+
+JENNIFER KOWALSKI, on behalf of
+herself and all others similarly situated,
+    Plaintiff-Appellant,
+        v.                                    Case No. 22-16543
+STREAMMAX INC.,
+    Defendant-Appellee.
+---------------------------------------------
+
+OPINION
+
+CIRCUIT JUDGE DIANA L. PETERSON, writing for the panel.
+
+BACKGROUND
+
+Jennifer Kowalski ("Kowalski") subscribed to StreamMax Inc.'s ("StreamMax") premium streaming
+service in January 2020 for $14.99/month. StreamMax systematically overcharged subscribers
+by $15/month through undisclosed "platform maintenance fees" added to billing statements but
+not reflected in the advertised price. Over 3 years, Kowalski was overcharged $540.
+Approximately 2.3 million subscribers were similarly affected.
+
+Kowalski filed a class action in the Northern District of California. StreamMax moved to
+compel individual arbitration under the Terms of Service.
+
+RELEVANT CONTRACT PROVISIONS
+
+Terms of Service Section 14 — Dispute Resolution:
+"Any dispute, claim, or controversy arising out of or relating to this Agreement shall be
+resolved exclusively through binding arbitration administered by the American Arbitration
+Association (AAA) under its Consumer Arbitration Rules."
+
+Section 14.3 — Class Action Waiver:
+"You agree that any arbitration shall be conducted on an individual basis only, and not as a
+class action or other representative proceeding. You expressly waive your right to
+participate in a class action or class-wide arbitration."
+
+Section 14.5 — Arbitration Costs:
+"Each party shall bear its own costs of arbitration, including filing fees and arbitrator
+compensation."
+
+AAA Consumer filing fee: $200 (for claims under $10,000)
+AAA Arbitrator compensation: approximately $1,500 per hearing day
+Estimated total arbitration cost per individual claim: $2,500-$4,000
+
+LEGAL ANALYSIS
+
+I. AT&T MOBILITY LLC v. CONCEPCION, 563 U.S. 333 (2011)
+
+The Supreme Court in Concepcion held that the Federal Arbitration Act (FAA) preempts state
+laws that condition the enforceability of arbitration agreements on the availability of class
+procedures. The FAA establishes a "liberal federal policy favoring arbitration agreements."
+
+Under Concepcion, states may NOT invalidate class action waivers in arbitration agreements
+solely because class proceedings would be a more "effective" means of resolving disputes.
+
+II. ITALIAN COLORS EXCEPTION
+
+In American Express Co. v. Italian Colors Restaurant, 570 U.S. 228 (2013), the Supreme Court
+considered whether a class action waiver in an arbitration agreement is enforceable when the
+cost of individually arbitrating exceeds the potential recovery.
+
+The Court held that the FAA does NOT permit courts to invalidate arbitration agreements on
+the ground that the cost of proving a claim makes individual arbitration impractical. The
+"effective vindication" exception is limited to situations where arbitration fees PREVENT a
+litigant from asserting its rights entirely.
+
+III. APPLICATION TO THE PRESENT CASE
+
+A. Economic Analysis
+Kowalski's individual claim: $540
+Estimated cost of individual arbitration: $2,500-$4,000
+Net result: Kowalski would LOSE $1,960-$3,460 by pursuing her claim individually.
+
+For the class of 2.3 million subscribers:
+Total overcharges: approximately $1.24 BILLION
+Individual arbitration makes recovery ECONOMICALLY IRRATIONAL for each subscriber.
+
+B. Effective Vindication Doctrine
+While Concepcion and Italian Colors strongly favor enforcement of class action waivers,
+there remains a narrow "effective vindication" exception. The exception applies when
+arbitration would not merely be inconvenient but would prevent the assertion of federal
+statutory rights entirely.
+
+However, Kowalski's claims arise under state consumer protection law (California UCL) and
+common law (unjust enrichment), not federal statutory rights. The Supreme Court has not
+clearly extended the effective vindication doctrine to state law claims.
+
+C. California Unconscionability Analysis
+Under California law, a contract is unconscionable if it is BOTH:
+1. Procedurally unconscionable: unequal bargaining power, fine print, take-it-or-leave-it
+2. Substantively unconscionable: unreasonably one-sided terms
+
+Procedural: StreamMax's Terms of Service are a classic adhesion contract — presented on a
+take-it-or-leave-it basis with no opportunity for negotiation. The arbitration clause was
+in Section 14 of a lengthy document that most consumers never read.
+
+Substantive: The class action waiver, combined with the cost of individual arbitration
+exceeding the claim value, effectively immunizes StreamMax from liability for systematic
+small-value overcharges affecting millions of consumers.
+
+IV. PUBLIC POLICY CONSIDERATIONS
+
+The dissent in Italian Colors (Justice Kagan) warned that enforcing class action waivers
+in cases involving small individual claims creates a "free pass" for companies to engage in
+widespread illegal conduct: "The monopolist gets to use its monopoly power to insist on a
+contract effectively depriving its victims of all legal recourse."
+
+This concern is directly applicable here. StreamMax's systematic overcharging generated an
+estimated $1.24 billion in wrongful revenue. Without class proceedings, no individual
+subscriber has an economic incentive to pursue a $540 claim through $2,500+ arbitration.
+
+HOLDING
+
+Following Concepcion and Italian Colors, and noting the absence of a clear Supreme Court
+exception for state law claims of this nature, we AFFIRM the district court's order
+compelling individual arbitration. The class action waiver in StreamMax's Terms of Service
+is enforceable under the FAA.
+
+However, we note with concern that this result effectively bars 2.3 million consumers from
+obtaining any remedy for systematic overcharges. We urge legislative action to address the
+gap between the FAA's policy favoring arbitration and the practical inability of consumers
+to vindicate small-value claims individually.
+
+AFFIRMED.
+
+/s/ Circuit Judge Diana L. Peterson
+United States Court of Appeals
+Ninth Circuit

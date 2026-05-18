@@ -1,0 +1,108 @@
+Artificial Intelligence Systems Accountability and Safety Act (AISASA-2026)
+Chapter 1: General Provisions
+Article 1 – Purpose
+
+This Act establishes mandatory requirements for the development, deployment, and use of artificial intelligence systems to ensure safety, accountability, transparency, and protection of fundamental rights.
+
+Article 2 – Scope
+
+This Act applies to:
+
+Developers of artificial intelligence systems
+Companies deploying AI in commercial or public services
+Government agencies using automated decision systems
+Third-party vendors integrating AI into existing platforms
+Chapter 2: Classification of AI Systems
+Article 3 – Risk Categories
+
+AI systems shall be classified into the following categories:
+
+Minimal Risk Systems: Basic automation tools with no decision-making impact on individuals
+Limited Risk Systems: Systems interacting with users (e.g., chatbots)
+High Risk Systems: Systems affecting legal status, employment, finance, or healthcare decisions
+Prohibited Systems: Systems designed for social scoring, mass biometric surveillance without consent, or manipulative behavioral control
+Chapter 3: Transparency Obligations
+Article 4 – Disclosure Requirement
+
+Users must be clearly informed when they are interacting with an AI system unless it is obvious from context.
+
+Article 5 – Explainability
+
+High-risk AI systems must provide understandable explanations for automated decisions, including:
+
+Data categories used in decision-making
+Logic or model basis (at a functional level)
+Key factors influencing outcomes
+Chapter 4: Data and Training Governance
+Article 6 – Lawful Data Use
+
+Training data must be:
+
+Collected lawfully
+Free from unauthorized personal data exploitation
+Documented with origin and purpose records
+Article 7 – Bias Prevention
+
+Developers must implement measures to detect and reduce discriminatory bias based on:
+
+Race or ethnicity
+Gender or identity
+Religion
+Disability
+Socioeconomic status
+Chapter 5: Human Oversight
+Article 8 – Mandatory Human Review
+
+High-risk AI decisions affecting legal rights or essential services must be:
+
+Reviewable by a qualified human operator
+Reversible upon human intervention
+Subject to escalation procedures
+Chapter 6: Safety and Security
+Article 9 – System Testing
+
+Before deployment, high-risk systems must undergo:
+
+Adversarial testing
+Stress testing under abnormal inputs
+Safety validation audits
+Article 10 – Incident Reporting
+
+Serious AI malfunctions or harmful outputs must be reported to the regulatory authority within 48 hours.
+
+Chapter 7: User Rights
+Article 11 – Right to Contest
+
+Individuals affected by AI-driven decisions have the right to:
+
+Request human review
+Challenge outcomes
+Receive justification for the decision
+Article 12 – Right to Opt-Out
+
+Where feasible, individuals may opt out of automated decision-making and request human-only processing.
+
+Chapter 8: Enforcement
+Article 13 – Violations
+
+Violations include:
+
+Deploying unapproved high-risk AI systems
+Concealing AI involvement in decision-making
+Using prohibited AI applications
+Article 14 – Penalties
+
+Penalties may include:
+
+Fines proportional to global revenue
+Suspension of AI system deployment rights
+Mandatory system recall or shutdown
+Civil liability for damages caused
+Chapter 9: Final Provisions
+Article 15 – Regulatory Authority
+
+A National Artificial Intelligence Safety Commission shall oversee compliance, audits, and certification.
+
+Article 16 – Review Cycle
+
+This Act shall be reviewed every 2 years to adapt to technological advancements.

@@ -1,0 +1,104 @@
+EUROPEAN DATA PROTECTION BOARD
+ENFORCEMENT DECISION
+---------------------------------------------
+
+IN THE MATTER OF:
+    FinSecure GmbH (Data Controller)
+    CloudVault Systems B.V. (Data Processor)                Case No. EDPB-2023-0891
+
+DECISION ON DATA BREACH LIABILITY UNDER GDPR
+
+BACKGROUND
+
+FinSecure GmbH ("FinSecure"), a German fintech company, suffered a data breach on
+September 12, 2023, exposing personal data of approximately 500,000 customers including
+names, email addresses, bank account numbers, and transaction histories.
+
+The breach occurred through a misconfigured API endpoint in infrastructure managed by
+CloudVault Systems B.V. ("CloudVault"), a Dutch cloud services provider acting as a data
+processor under a Data Processing Agreement ("DPA") dated January 8, 2021.
+
+RELEVANT PROVISIONS
+
+Article 32 GDPR — Security of Processing:
+"Taking into account the state of the art, the costs of implementation and the nature,
+scope, context and purposes of processing as well as the risk of varying likelihood and
+severity for the rights and freedoms of natural persons, the controller and the processor
+shall implement appropriate technical and organisational measures to ensure a level of
+security appropriate to the risk, including as appropriate:
+(a) the pseudonymisation and encryption of personal data;
+(b) the ability to ensure the ongoing confidentiality, integrity, availability and
+    resilience of processing systems;
+(c) the ability to restore the availability and access to personal data in a timely manner;
+(d) a process for regularly testing, assessing and evaluating the effectiveness of
+    technical and organisational measures."
+
+DPA Section 4.2 — Security Measures:
+"Processor shall implement and maintain industry-standard security measures to protect
+Personal Data against unauthorized access, disclosure, alteration, or destruction."
+
+DPA Section 11.1 — Liability Cap:
+"Processor's total aggregate liability under this Agreement shall not exceed the fees paid
+by Controller to Processor in the twelve (12) months preceding the claim, currently
+estimated at EUR 240,000."
+
+ANALYSIS
+
+I. CONTROLLER vs. PROCESSOR CLASSIFICATION
+
+Under Article 4(7) GDPR, the "controller" determines the purposes and means of processing.
+Under Article 4(8), the "processor" processes data on behalf of the controller.
+
+FinSecure determined the purposes (fintech services) and essential means (what data to
+process). CloudVault provided the technical infrastructure. CloudVault is properly classified
+as a DATA PROCESSOR, not a joint controller, as it did not determine the purposes of
+processing.
+
+However, under Article 28(3)(f), CloudVault had an obligation to "assist the controller in
+ensuring compliance with Articles 32 to 36." CloudVault's failure to properly configure API
+security represents a breach of its processor obligations.
+
+II. ADEQUACY OF "INDUSTRY-STANDARD SECURITY"
+
+The DPA's reference to "industry-standard security measures" is vague and does NOT satisfy
+the specificity requirements of Article 28(3) GDPR. Article 32 requires specific measures
+including encryption, pseudonymisation, and regular testing.
+
+The investigation revealed:
+- The breached API endpoint was NOT encrypted (violation of Art. 32(1)(a))
+- No penetration testing had been conducted in 18 months (violation of Art. 32(1)(d))
+- Multi-factor authentication was not enforced for administrative access
+- CloudVault's ISO 27001 certification had lapsed 6 months prior
+
+III. FINES AND LIABILITY
+
+Under Article 83(4) GDPR, infringements of processor obligations under Article 28 or 32
+are subject to fines up to EUR 10,000,000 or 2% of total worldwide annual turnover,
+whichever is higher.
+
+Under Article 83(5) GDPR, infringements of the basic principles of processing (Articles 5,
+6, 9) are subject to fines up to EUR 20,000,000 or 4% of total worldwide annual turnover.
+
+FinSecure's annual turnover: EUR 85,000,000
+CloudVault's annual turnover: EUR 45,000,000
+
+Maximum fine for FinSecure: EUR 3,400,000 (4% of turnover)
+Maximum fine for CloudVault: EUR 900,000 (2% of turnover)
+
+IV. CONTRACTUAL LIABILITY CAP
+
+The DPA caps CloudVault's liability at EUR 240,000. However, GDPR fines are regulatory
+penalties imposed by supervisory authorities and CANNOT be limited by contractual caps.
+The liability cap applies only to contractual claims between the parties, not to regulatory
+fines or data subject compensation claims under Article 82 GDPR.
+
+DECISION
+
+1. FinSecure is fined EUR 1,200,000 for failure to ensure adequate processor oversight
+   (Art. 28) and failure to implement sufficient technical measures (Art. 32).
+2. CloudVault is fined EUR 450,000 for failure to implement appropriate security measures
+   (Art. 32) and failure to assist the controller in compliance (Art. 28(3)(f)).
+3. Both parties are ordered to implement encryption, MFA, and quarterly penetration testing
+   within 90 days.
+
+ORDERED this 20th day of December, 2023.

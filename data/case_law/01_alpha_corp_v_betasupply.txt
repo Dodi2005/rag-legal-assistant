@@ -1,0 +1,109 @@
+UNITED STATES DISTRICT COURT
+SOUTHERN DISTRICT OF NEW YORK
+---------------------------------------------
+
+ALPHA CORPORATION,
+    Plaintiff,
+        v.                                    Case No. 2021-CV-04523
+BETASUPPLY LLC,
+    Defendant.
+---------------------------------------------
+
+OPINION AND ORDER
+
+JUDGE SARAH M. THORNTON
+
+BACKGROUND
+
+Alpha Corporation ("Alpha") and BetaSupply LLC ("Beta") entered into a Supply Agreement
+dated March 15, 2018 (the "Agreement"), pursuant to which Beta agreed to supply Alpha with
+specialized semiconductor components for a term of three years. The Agreement contained a
+force majeure clause in Section 7.1.
+
+In March 2020, Beta notified Alpha that it would be unable to fulfill its delivery obligations
+due to factory shutdowns mandated by the Chinese government in response to the COVID-19
+pandemic. Alpha subsequently suffered production delays and lost approximately $3.4 million
+in downstream contracts.
+
+RELEVANT CONTRACT PROVISIONS
+
+Section 7.1 — Force Majeure:
+"Neither party shall be liable for any failure or delay in performing its obligations under this
+Agreement where such failure or delay results from Force Majeure Events, defined as: natural
+disasters, acts of God, war, terrorism, governmental action, fire, flood, earthquake, or labor
+strikes. The affected party must provide written notice within ten (10) business days of the
+occurrence of the Force Majeure Event."
+
+Section 7.2 — Limitation:
+"Force majeure shall not excuse performance if the event was reasonably foreseeable at the
+time of execution or if the affected party failed to take commercially reasonable steps to
+mitigate the impact."
+
+LEGAL ANALYSIS
+
+I. WHETHER COVID-19 CONSTITUTES A FORCE MAJEURE EVENT
+
+The threshold question is whether the COVID-19 pandemic falls within the enumerated Force
+Majeure Events in Section 7.1 of the Agreement.
+
+A. Textual Analysis
+
+The clause lists "natural disasters, acts of God, war, terrorism, governmental action, fire,
+flood, earthquake, or labor strikes." Notably, the clause does NOT include "pandemic,"
+"epidemic," "disease," or "public health emergency."
+
+However, the clause does include "governmental action." The Chinese government's mandatory
+factory shutdown orders constitute governmental action within the plain meaning of that term.
+See Hess Corp. v. Port Authority Trans-Hudson Corp., 2021 WL 1165894 (S.D.N.Y. 2021)
+(holding that government-mandated COVID-19 closures constitute "governmental action" under
+force majeure clauses).
+
+B. Ejusdem Generis Doctrine
+
+Under the doctrine of ejusdem generis, general terms in a list are interpreted to be of the
+same kind as the specific terms listed. The enumerated events — natural disasters, fire, flood,
+earthquake — suggest physical/natural disruptions. A pandemic, while natural in origin, is
+categorically different.
+
+However, the inclusion of "governmental action" broadens the clause beyond purely physical
+events. The Court finds that government-mandated shutdowns due to COVID-19 fall within the
+scope of "governmental action."
+
+C. Foreseeability
+
+Section 7.2 provides that force majeure does not excuse performance if the event was
+"reasonably foreseeable at the time of execution." The Agreement was executed in March 2018,
+approximately two years before the COVID-19 pandemic. The Court finds that a global pandemic
+of this scale was NOT reasonably foreseeable at the time of contracting.
+
+II. DOCTRINE OF FRUSTRATION OF PURPOSE
+
+Even if the force majeure clause does not apply, Beta argues the doctrine of frustration of
+purpose should excuse its performance. Under Restatement (Second) of Contracts § 265,
+frustration requires that: (1) the party's principal purpose is substantially frustrated;
+(2) the frustrating event was not reasonably foreseeable; and (3) the frustrating event was
+not the fault of the party seeking relief.
+
+The Court notes that frustration of purpose typically applies to the buyer's side — where
+the purpose of the contract has been defeated. Here, Beta's defense is more properly
+characterized as impracticability under UCC § 2-615.
+
+III. DAMAGES
+
+Alpha claims $3.4 million in consequential damages from lost downstream contracts. Under
+Section 9.3 of the Agreement, consequential damages are limited to a cap of $1.5 million.
+The Court finds this limitation enforceable.
+
+HOLDING
+
+HELD: COVID-19-related government shutdown orders constitute "governmental action" within
+the meaning of Section 7.1 of the Supply Agreement. Beta's performance obligation is
+excused for the period of the government-mandated shutdown. However, Beta must demonstrate
+commercially reasonable mitigation efforts for the period following the lifting of
+restrictions. Alpha's damages claim is limited to $1.5 million per the contractual cap.
+
+ORDERED this 15th day of September, 2021.
+
+/s/ Judge Sarah M. Thornton
+United States District Court
+Southern District of New York

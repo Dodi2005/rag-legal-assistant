@@ -1,0 +1,104 @@
+AMERICAN ARBITRATION ASSOCIATION
+CONSTRUCTION INDUSTRY ARBITRATION TRIBUNAL
+---------------------------------------------
+
+PREMIER BUILDERS LLC,
+    Claimant,
+        v.                                    AAA Case No. 01-23-0004-7821
+GREENFIELD COMMERCIAL PROPERTIES INC.,
+    Respondent.
+---------------------------------------------
+
+ARBITRATION AWARD
+
+ARBITRATOR: HON. JAMES P. WHEELER (RET.)
+
+FACTS
+
+Premier Builders LLC ("Premier") entered into a Fixed-Price Construction Contract ("Contract")
+with Greenfield Commercial Properties Inc. ("Greenfield") on February 1, 2022, for the
+construction of a 4-story commercial office building at 500 Innovation Drive, Austin, Texas.
+The Contract price was $5,000,000, with a completion date of December 31, 2022.
+
+During construction, Greenfield's project manager, Robert Hanson, requested 23 change orders
+between April and October 2022, valued at a total of $1,200,000. These changes included:
+- Upgrading the HVAC system from standard to high-efficiency ($340,000)
+- Adding a rooftop terrace with structural reinforcement ($280,000)
+- Expanding the parking structure by 40 spaces ($250,000)
+- Upgrading electrical systems to support EV charging ($180,000)
+- Various interior finish upgrades ($150,000)
+
+Premier completed all 23 change orders. Only 8 of the 23 change orders were documented in
+signed AIA G701 Change Order forms. The remaining 15 were authorized through verbal
+instructions from Hanson or via informal email communications.
+
+Greenfield refuses to pay the $1,200,000, arguing that (a) the unsigned change orders are
+invalid, and (b) the work was within the original scope.
+
+LEGAL ANALYSIS
+
+I. CHANGE ORDER REQUIREMENTS UNDER THE CONTRACT
+
+Section 7.2 — Changes in Work:
+"The Owner may order changes in the Work within the general scope of the Contract. All
+changes shall be authorized by written Change Order signed by both the Owner and the
+Contractor, using AIA Form G701 or equivalent."
+
+Section 7.3 — Constructive Change Orders:
+"If the Contractor believes that instructions from the Owner constitute a change to the
+Contract, the Contractor shall promptly notify the Owner in writing before proceeding."
+
+II. VALIDITY OF UNSIGNED CHANGE ORDERS
+
+A. Formal Change Orders (8 of 23)
+The 8 signed AIA G701 Change Orders are valid and enforceable. Their combined value is
+$480,000. Greenfield does not dispute these.
+
+B. Verbal and Email-Authorized Changes (15 of 23)
+The remaining 15 changes, valued at $720,000, were authorized through verbal instructions
+or informal emails from Greenfield's project manager. Under the strict terms of Section 7.2,
+these are not formally valid change orders.
+
+However, three legal doctrines support Premier's claim:
+
+1. CONSTRUCTIVE CHANGE ORDER DOCTRINE
+Where an owner directs work beyond the original scope without issuing a formal change order,
+the law implies a "constructive change order." The contractor is entitled to compensation
+for the additional work performed at the owner's direction. See Precision Pine & Timber,
+Inc. v. United States, 596 F.3d 817 (Fed. Cir. 2010).
+
+2. WAIVER OF FORMAL REQUIREMENTS
+Greenfield's project manager consistently authorized changes without formal documentation
+over a 6-month period. By accepting the verbal/email change order process and allowing
+Premier to proceed, Greenfield waived the written change order requirement. See Weir v.
+Citicorp National Services, Inc., 345 So. 2d 1356 (holding that repeated course of dealing
+can waive contractual formalities).
+
+3. UNJUST ENRICHMENT
+Even if the informal change orders are contractually invalid, Premier performed valuable
+work that Greenfield accepted and benefited from. Under the doctrine of unjust enrichment,
+Greenfield cannot retain the benefit of the improvements without compensating Premier.
+The elements are met: (a) Premier conferred a benefit on Greenfield; (b) Greenfield had
+knowledge of the benefit; (c) Greenfield accepted and retained the benefit; (d) Retention
+without payment would be unjust.
+
+III. SCOPE OF WORK ANALYSIS
+
+Greenfield argues the 23 changes were within the original scope. The Tribunal disagrees.
+The original scope specified a "standard commercial office building." Adding a rooftop
+terrace, expanding the parking structure, upgrading to high-efficiency HVAC, and installing
+EV charging infrastructure are plainly outside the original scope and constitute extra work.
+
+AWARD
+
+1. Greenfield shall pay Premier $480,000 for the 8 formally documented change orders.
+2. Greenfield shall pay Premier $648,000 for the 15 informal change orders (90% of
+   claimed value, reduced by 10% for Premier's failure to follow Section 7.3 notice
+   requirements).
+3. Total award: $1,128,000 plus interest at 5% per annum from January 1, 2023.
+
+This Award is final and binding.
+
+/s/ Hon. James P. Wheeler (Ret.)
+Arbitrator
+American Arbitration Association

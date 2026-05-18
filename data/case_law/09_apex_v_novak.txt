@@ -1,0 +1,119 @@
+UNITED STATES DISTRICT COURT
+EASTERN DISTRICT OF VIRGINIA
+---------------------------------------------
+
+APEX ENTERPRISE SOLUTIONS INC.,
+    Plaintiff,
+        v.                                    Case No. 1:2023-CV-01294
+RICHARD NOVAK,
+    Defendant.
+---------------------------------------------
+
+OPINION AND ORDER
+
+JUDGE CATHERINE S. BROOKS
+
+BACKGROUND
+
+Richard Novak ("Novak") served as Vice President of Sales at Apex Enterprise Solutions Inc.
+("Apex") from January 2018 to September 2023. On September 1, 2023, two weeks before his
+resignation, Novak emailed himself the following from his work account to his personal email:
+
+1. A customer contact database containing 5,247 enterprise client entries with names, contact
+   information, purchase history, and contract renewal dates
+2. Apex's internal pricing matrices and discount structures
+3. The complete sales pipeline showing 87 active deals worth approximately $14.3 million
+4. Strategic account plans for Apex's top 50 customers
+
+Novak resigned on September 15, 2023, and joined DirectRival Corp ("DirectRival"), a direct
+competitor, as SVP of Sales on October 1, 2023. Within 60 days, DirectRival approached 23
+of Apex's current customers, resulting in 8 customers switching to DirectRival.
+
+Apex filed suit under the Defend Trade Secrets Act (DTSA) and Virginia trade secret law,
+seeking injunctive relief and damages.
+
+LEGAL ANALYSIS
+
+I. TRADE SECRET STATUS UNDER THE DEFEND TRADE SECRETS ACT
+
+The Defend Trade Secrets Act (18 U.S.C. § 1836) defines a "trade secret" as information that:
+(a) The owner has taken reasonable measures to keep secret; AND
+(b) Derives independent economic value from not being generally known to, and not being
+    readily ascertainable through proper means by, another person
+
+A. Customer Contact Database
+The customer list with 5,247 entries, purchase histories, and renewal dates qualifies as a
+trade secret. Apex demonstrated:
+- The list was compiled over 5+ years at significant expense
+- It includes proprietary purchase history and renewal data NOT publicly available
+- It was stored on access-controlled systems with confidentiality labels
+- Employees signed NDAs acknowledging its confidential nature
+
+See Ruckelshaus v. Monsanto Co., 467 U.S. 986 (1984) (customer lists can constitute trade
+secrets when they include confidential business data beyond publicly available information).
+
+B. Pricing Matrices
+Apex's internal pricing and discount structures are trade secrets. They represent competitive
+strategy that would allow a competitor to undercut Apex's prices with precision.
+
+C. Sales Pipeline
+The active deals pipeline constitutes a trade secret as it reveals Apex's business
+opportunities, customer needs, and strategic priorities.
+
+II. MISAPPROPRIATION
+
+Under DTSA § 1839(5), misappropriation includes acquisition by improper means or disclosure
+without consent. Novak:
+1. Emailed confidential files to his personal account without authorization
+2. Used the data to target Apex's customers at DirectRival
+3. Violated his NDA (Employment Agreement Section 9) which defined the customer database,
+   pricing, and pipeline as "Confidential Information"
+
+III. NDA ANALYSIS
+
+Section 9.1 — Confidentiality:
+"Employee agrees to maintain in strict confidence all Confidential Information of the Company,
+including but not limited to: customer lists, pricing information, business strategies, sales
+data, financial information, and proprietary business processes."
+
+Section 9.2 — Return of Materials:
+"Upon termination, Employee shall immediately return all Company materials, documents, and
+data, and shall not retain any copies in any form."
+
+Novak violated both provisions by retaining and using Apex's confidential data.
+
+IV. REMEDIES
+
+A. Injunctive Relief
+Under DTSA § 1836(b)(3)(A), the Court may grant an injunction to prevent actual or
+threatened misappropriation. Given that Novak has already used the data to solicit Apex's
+customers, injunctive relief is appropriate to:
+- Prohibit Novak from using or disclosing any Apex trade secrets
+- Prohibit Novak from soliciting any Apex customer for a period of 18 months
+- Require Novak to return and certify destruction of all Apex data
+
+B. Damages
+Under DTSA § 1836(b)(3)(B), Apex is entitled to damages for:
+- Actual loss caused by misappropriation: Lost revenue from 8 switched customers ($2.1M
+  in annual contract value)
+- Unjust enrichment: DirectRival's gains from the misappropriated data
+- Reasonable royalty: Alternative measure if actual damages are difficult to calculate
+
+C. Exemplary Damages and Attorney's Fees
+Under DTSA § 1836(b)(3)(C)-(D), if misappropriation is "willful and malicious," the Court
+may award exemplary damages up to 2x the actual damages, plus attorney's fees. Novak's
+deliberate exfiltration of data immediately before resignation demonstrates willful conduct.
+
+HOLDING
+
+HELD: Apex's customer database, pricing matrices, and sales pipeline constitute trade secrets
+under the DTSA. Novak's exfiltration and use of this data constitutes willful misappropriation.
+Apex is granted: (1) Permanent injunction against Novak's use of trade secrets; (2) 18-month
+customer non-solicitation order; (3) Actual damages of $2,100,000; (4) Exemplary damages of
+$2,100,000 (2x for willful conduct); (5) Attorney's fees and costs.
+
+ORDERED this 28th day of February, 2024.
+
+/s/ Judge Catherine S. Brooks
+United States District Court
+Eastern District of Virginia

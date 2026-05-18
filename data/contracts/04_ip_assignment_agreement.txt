@@ -1,0 +1,62 @@
+EMPLOYMENT AGREEMENT — INTELLECTUAL PROPERTY ASSIGNMENT
+
+Between:
+DATAWORKS INC. ("Company")
+AND
+DR. PRIYA SHARMA ("Employee")
+
+Effective Date: August 1, 2020
+
+1. POSITION
+Employee is hired as Senior Data Scientist in the Financial Analytics Division.
+
+2. COMPENSATION
+Base Salary: $210,000 per year. Equity: 20,000 stock options, 4-year vesting.
+
+3. AT-WILL EMPLOYMENT
+Employment is at-will under California law.
+
+4. CONFIDENTIALITY
+4.1 Employee shall maintain in strict confidence all proprietary information including
+algorithms, data models, customer data, and business strategies.
+
+5. INTELLECTUAL PROPERTY ASSIGNMENT
+
+5.1 Assignment: Employee hereby assigns and agrees to assign to the Company all right,
+title, and interest in and to all Inventions (as defined below) that are conceived,
+developed, reduced to practice, or created by Employee, solely or jointly, during the
+period of Employee's employment with the Company.
+
+5.2 Definition of Inventions: "Inventions" means all inventions, innovations, improvements,
+developments, methods, processes, compositions, works of authorship, designs, formulas,
+algorithms, software programs, and discoveries, whether or not patentable or copyrightable.
+
+5.3 Disclosure: Employee shall promptly disclose all Inventions to the Company in writing.
+
+5.4 Work Product: All work product created by Employee in the course of employment is the
+exclusive property of the Company.
+
+5.5 Prior Inventions: Employee has listed on Exhibit A all prior inventions that Employee
+wishes to exclude from this Agreement.
+
+6. NON-SOLICITATION
+6.1 For 12 months following termination, Employee shall not solicit Company employees or
+customers.
+
+7. RETURN OF MATERIALS
+7.1 Upon termination, Employee shall return all Company property and delete all Company
+data from personal devices.
+
+8. GOVERNING LAW
+8.1 This Agreement is governed by the laws of the State of California.
+
+9. ENTIRE AGREEMENT
+9.1 This is the entire agreement between the parties.
+
+DATAWORKS INC.                        EMPLOYEE
+By: /s/ Robert Chen                   /s/ Dr. Priya Sharma
+Title: CEO                            Date: August 1, 2020
+Date: August 1, 2020
+
+NOTE: This Agreement does NOT include the notice required by California Labor Code Section
+2872 regarding employee rights under Section 2870.

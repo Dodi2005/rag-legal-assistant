@@ -1,0 +1,107 @@
+UNITED STATES DISTRICT COURT
+NORTHERN DISTRICT OF CALIFORNIA
+---------------------------------------------
+
+DATAWORKS INC.,
+    Plaintiff,
+        v.                                    Case No. 3:2023-CV-01847
+DR. PRIYA SHARMA,
+    Defendant.
+---------------------------------------------
+
+OPINION AND ORDER
+
+JUDGE MICHAEL T. OCONNOR
+
+BACKGROUND
+
+DataWorks Inc. ("DataWorks") employed Dr. Priya Sharma ("Sharma") as a Senior Data
+Scientist from August 2020 to November 2022. During her employment, Sharma signed an
+Employment Agreement containing an Intellectual Property Assignment clause (Section 5):
+
+Section 5.1 — IP Assignment:
+"Employee hereby assigns and agrees to assign to the Company all right, title, and interest
+in and to all Inventions (as defined below) that are conceived, developed, reduced to
+practice, or created by Employee, solely or jointly, during the period of Employee's
+employment with the Company."
+
+Section 5.2 — Definition of Inventions:
+"'Inventions' means all inventions, innovations, improvements, developments, methods,
+processes, compositions, works of authorship, designs, formulas, algorithms, software
+programs, and discoveries, whether or not patentable or copyrightable."
+
+Beginning in January 2022, Sharma independently developed a novel machine learning
+algorithm for natural language processing ("NLP Algorithm") during evenings and weekends,
+using her personal laptop, personal cloud computing accounts (AWS personal), and no
+DataWorks resources. The NLP Algorithm was designed for healthcare applications, which is
+outside DataWorks' core business of financial analytics.
+
+In April 2023, Sharma filed a provisional patent application for the NLP Algorithm. DataWorks
+claims ownership under Section 5.1 of the Employment Agreement.
+
+LEGAL ANALYSIS
+
+I. CALIFORNIA LABOR CODE SECTIONS 2870-2872
+
+California Labor Code Section 2870 provides critical protections for employee inventors:
+
+"(a) Any provision in an employment agreement which provides that an employee shall assign,
+or offer to assign, any of his or her rights in an invention to his or her employer shall
+not apply to an invention that the employee developed entirely on his or her own time
+without using the employer's equipment, supplies, facilities, or trade secret information
+except for those inventions that either:
+
+(1) Relate at the time of conception or reduction to practice of the invention to the
+    employer's business, or actual or demonstrably anticipated research or development of
+    the employer; or
+
+(2) Result from any work performed by the employee for the employer."
+
+II. APPLICATION TO SHARMA'S NLP ALGORITHM
+
+Applying the Section 2870 factors:
+
+A. Own Time: Sharma developed the algorithm during evenings and weekends — entirely on her
+   OWN TIME. ✓
+
+B. Without Employer Resources: Sharma used her PERSONAL laptop and PERSONAL AWS account.
+   No DataWorks equipment, facilities, or supplies were used. ✓
+
+C. Without Trade Secrets: The NLP Algorithm was designed for healthcare NLP, a field
+   entirely different from DataWorks' financial analytics platform. DataWorks has not
+   demonstrated that any of its trade secrets were incorporated. ✓
+
+D. Relation to Employer's Business: DataWorks is a financial analytics company. The NLP
+   Algorithm is designed for healthcare applications. While both involve data science
+   techniques, the Court finds that healthcare NLP does NOT "relate to" DataWorks' financial
+   analytics business within the meaning of Section 2870(a)(1).
+
+E. Result from Work for Employer: The NLP Algorithm is a novel approach to medical text
+   analysis. It did not result from any work Sharma performed for DataWorks. ✓
+
+III. OVERBREADTH OF THE IP CLAUSE
+
+Section 5.1 of the Employment Agreement purports to assign ALL inventions conceived "during
+the period of employment" without any limitation. This is precisely the type of overbroad
+clause that Section 2870 was designed to limit.
+
+Under Section 2872, an employment agreement that requires assignment of rights in inventions
+that Section 2870 protects "is against the public policy of this state and is unenforceable."
+
+The Court notes that DataWorks' Employment Agreement fails to include the notice required
+by Section 2872, which states that employers must provide employees with written notice of
+the protections of Section 2870.
+
+HOLDING
+
+HELD: The NLP Algorithm developed by Dr. Sharma is protected under California Labor Code
+Section 2870. Sharma developed the invention entirely on her own time, without employer
+resources, and the invention does not relate to DataWorks' business. DataWorks' IP assignment
+clause (Section 5.1) is unenforceable as applied to the NLP Algorithm. DataWorks' claim for
+ownership is DENIED.
+
+ORDERED this 8th day of March, 2024.
+
+/s/ Judge Michael T. O'Connor
+United States District Court
+Northern District of California
